@@ -1,3 +1,17 @@
+## [1.2.2](https://github.com/[secure]/[secure].de/compare/v1.2.1...v1.2.2) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** Bump nginx from 1.31.9-alpine-slim to 1.31.10-alpine-slim ([#28](https://github.com/[secure]/[secure].de/issues/28)) [ci skip] ([9652de8](https://github.com/[secure]/[secure].de/commit/9652de8dbef34ebc914c9579acb25464db9ced6c))
+* **deps:** Bump node from 26.13.1-alpine to 26.14.0-alpine ([#27](https://github.com/[secure]/[secure].de/issues/27)) ([586d0b9](https://github.com/[secure]/[secure].de/commit/586d0b9d516a2c55fa184969b99956f06170987a))
+* **deps:** Bump react-router-dom from 7.18.6 to 7.18.7 ([#29](https://github.com/[secure]/[secure].de/issues/29)) [ci skip] ([edd3777](https://github.com/[secure]/[secure].de/commit/edd3777dafbaa51a99c81ac616adf5ea947fc376))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @types/react from 19.3.0 to 19.3.3 ([#30](https://github.com/[secure]/[secure].de/issues/30)) [ci skip] ([0c5b218](https://github.com/[secure]/[secure].de/commit/0c5b21845bb93d750495d95d892846bde188ee46))
+* **deps-dev:** Bump oxlint from 1.94.0 to 1.95.0 ([#32](https://github.com/[secure]/[secure].de/issues/32)) [ci skip] ([9536f09](https://github.com/[secure]/[secure].de/commit/9536f09bc9250a2834a0684b492a581999c71d60))
+* **deps-dev:** Bump vite from 8.3.8 to 8.4.0 ([#31](https://github.com/[secure]/[secure].de/issues/31)) [ci skip] ([002f629](https://github.com/[secure]/[secure].de/commit/002f6299f71d4e3985b70bce3c4af5ab5a1d192e))
+
 ## [1.2.1](https://github.com/[secure]/[secure].de/compare/v1.2.0...v1.2.1) (2026-11-28)
 
 ### Bug Fixes
