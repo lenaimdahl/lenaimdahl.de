@@ -1,3 +1,20 @@
+## [1.2.3](https://github.com/[secure]/[secure].de/compare/v1.2.2...v1.2.3) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** Bump node from `0b8e30c` to `454d0b0` ([#33](https://github.com/[secure]/[secure].de/issues/33)) ([e27097e](https://github.com/[secure]/[secure].de/commit/e27097eece8558b23457e44fd8d80e861e80f7d8))
+
+### Continuous Integration
+
+* **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 ([#34](https://github.com/[secure]/[secure].de/issues/34)) ([5f76fe4](https://github.com/[secure]/[secure].de/commit/5f76fe4d66502e49e245b230660c2b546a5dcfb0))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#38](https://github.com/[secure]/[secure].de/issues/38)) ([da2b066](https://github.com/[secure]/[secure].de/commit/da2b066ea9911524e586001fc99f4b769520b942))
+* **deps-dev:** Bump oxlint from 1.95.0 to 1.96.0 ([#36](https://github.com/[secure]/[secure].de/issues/36)) ([aacd651](https://github.com/[secure]/[secure].de/commit/aacd651af252c78be7663dd517afc1a533c23e5f))
+* **deps-dev:** Bump prettier from 3.10.1 to 3.10.2 ([#35](https://github.com/[secure]/[secure].de/issues/35)) ([3a49287](https://github.com/[secure]/[secure].de/commit/3a49287eda5522c0588b94a724ecf5d3d983caa8))
+* **deps-dev:** Bump vite from 8.4.0 to 8.4.1 ([#37](https://github.com/[secure]/[secure].de/issues/37)) ([9d8cb93](https://github.com/[secure]/[secure].de/commit/9d8cb93bb326be49fb9bcaf556cd1818e374ab1f))
+
 ## [1.2.2](https://github.com/[secure]/[secure].de/compare/v1.2.1...v1.2.2) (2026-12-04)
 
 ### Bug Fixes
