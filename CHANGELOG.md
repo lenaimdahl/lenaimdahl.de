@@ -1,3 +1,9 @@
+## [1.2.4](https://github.com/[secure]/[secure].de/compare/v1.2.3...v1.2.4) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** Bump nginx to 1.31.11 ([6000b9b](https://github.com/[secure]/[secure].de/commit/6000b9bbd89513846a073ae4c32ec382f276247b))
+
 ## [1.2.3](https://github.com/[secure]/[secure].de/compare/v1.2.2...v1.2.3) (2026-12-11)
 
 ### Bug Fixes
